@@ -3,7 +3,7 @@
 
 ## 📋 Description
 
-**Ice Walker** est un projet éducatif développé en **NSI (Numérique et Sciences Informatiques)** pour l'année 2025. Il s'agit d'une application avec une interface graphique permettant de gérer et simuler le comportement d'un pingouin se déplaçant sur de la glace.
+**Ice Walker** est un projet éducatif développé en **NSI (Numérique et Sciences Informatiques)** pour l'année 2025. Il s'agit d'une application avec une interface console permettant de gérer et simuler le comportement d'un pingouin se déplaçant sur de la glace.
 
 ## 🛠️ Technologie
 
@@ -67,7 +67,7 @@ Le projet utilise une base de données SQLite (`data.db`) pour la persistance de
 ## 📝 Notes
 
 Ce projet a été développé comme exercice pratique dans le cadre du cours de NSI, mettant l'accent sur :
-- La création d'interfaces graphiques en Python
+- La création d'interfaces console en Python
 - La gestion de bases de données
 - Les bonnes pratiques de programmation
 - Le travail en équipe et la réflexion critique sur le processus de développement
@@ -87,7 +87,7 @@ Le README inclut :
 - ✅ **Description du projet** - Un projet NSI 2025 sur le thème du pingouin
 - ✅ **Technologie** - Python 100%
 - ✅ **Structure du projet** - Tous les fichiers et dossiers détectés
-- ✅ **Fonctionnalités principales** - Interface consolme, base de données, simulation
+- ✅ **Fonctionnalités principales** - Interface console, base de données, simulation
 - ✅ **Instructions d'installation** - Comment lancer l'application
 - ✅ **Documentation des fichiers** - Explications pour chaque document important
 - ✅ **Base de données** - Information sur data.db
